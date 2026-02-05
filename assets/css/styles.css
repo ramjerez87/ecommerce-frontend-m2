@@ -1,0 +1,6 @@
+.img-producto-card {
+    height: 420px;      
+    width: 200px     
+    object-fit: cover;   
+    object-position: center;
+}
